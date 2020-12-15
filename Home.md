@@ -13,28 +13,28 @@ So,I decided to drop some columns, not used in analysis, and I created the new d
 * then, dealing with remain columns
 
 ### Then, we will going through the following questions:
-> 1. what is the effect of release_year on the following:
+1. what is the effect of release_year on the following:
 >  * Number of movies 
 >  * Quality of movies
 
 2. what is the effect of release_year on the following:
-A. budget_adj for movies production depending on yearly average budget_adj 
-B. revenue_adj from movies depending on yearly average revenue_adj 
-C. profit of movies production depending on yearly average profit
+> * Budget_adj for movies production depending on yearly average budget_adj 
+> * Revenue_adj from movies depending on yearly average revenue_adj 
+> * Profit of movies production depending on yearly average profit
 
 3. what is the effect of runtime on the following:
-A. Number of watching using vote_number 
-B. Top 10 runtime of total vote_count over years 
-C. Best runtime period in minites attracting more vote_counts (watching times)
+> * Number of watching using vote_number 
+> * Top 10 runtime of total vote_count over years 
+> * Best runtime period in minites attracting more vote_counts (watching times)
 
 4. From production_companies we will answer the following:
-A. Most sharing production companies over the years regardless of their position in production_companies column
-B. Most sharing production companies over the years depending on their position in production_companies column
-C. The most total sharing production company (company name and its share no.) per decade.
-D. The most total sharing production company (company name and its share no.) per year.
+> * Most sharing production companies over the years regardless of their position in production_companies column
+> * Most sharing production companies over the years depending on their position in production_companies column
+> * The most total sharing production company (company name and its share no.) per decade.
+> * The most total sharing production company (company name and its share no.) per year.
 
 5. From genre we will answer the following:
-A. Most produced genre over the years regardless of their position in genre column
-B. Most produced genre over the years depending on their position in genre column
-C. The most total produced genre (genre name and number) per decade.
-D. The most total produced genre (genre name and number) per year.
+> * Most produced genre over the years regardless of their position in genre column
+> * Most produced genre over the years depending on their position in genre column
+> * The most total produced genre (genre name and number) per decade.
+> * The most total produced genre (genre name and number) per year.
