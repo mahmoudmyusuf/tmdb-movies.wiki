@@ -13,9 +13,9 @@ So,I decided to drop some columns, not used in analysis, and I created the new d
 * then, dealing with remain columns
 
 ### Then, we will going through the following questions:
-1. what is the effect of release_year on the following:
->  Number of movies 
->  Quality of movies
+> 1. what is the effect of release_year on the following:
+>  * Number of movies 
+>  * Quality of movies
 
 2. what is the effect of release_year on the following:
 A. budget_adj for movies production depending on yearly average budget_adj 
